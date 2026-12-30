@@ -1,12 +1,28 @@
-# Nghịch Thiên Cải Mệnh v4.7.6
+# Nghịch Thiên Cải Mệnh v4.7.9
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.7.6 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.7.9 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.7.9
+- Cấp đồ có thể chạy lặp lại ở cùng cảnh giới hoặc sau đột phá, tính lại từ cảnh giới và kinh mạch hiện tại. Nếu dữ liệu vừa đồng bộ, thử lại một lần với snapshot mới; không ghi trên snapshot đã lỗi thời. Khi đang tự nâng, nút cấp thủ công đợi lượt tự nâng xong.
+- Tự nâng ưu tiên lấp ô mới mở thay vì giữ bộ có ít ô hơn; chỉ đánh dấu hoàn tất cấp bộ sau khi cấp thành công, không nhầm với cập nhật dị hỏa/bản mệnh.
+- So sánh snapshot không phụ thuộc thứ tự khóa JSON; báo rõ lỗi tháo/lắp và xác nhận bộ mới trên state sau lệnh Dev. Giữ bộ cũ khi lỗi giao dịch. Không thay đổi công thức tính điểm trang bị.
+- Kiểm thử mô phỏng sáu cảnh giới, ba mục tiêu, cấp lại cùng cảnh giới, cập nhật tự động, lỗi tháo đồ và thử lại, cùng tám bộ hồi quy cũ. Chưa tái hiện lỗi cụ thể trên game live của người dùng.
+ 
+## Thay đổi 4.7.8
+- Hồng Mông Đạo Căn: nhận diện phẩm cao nhất trong API kiểm tra linh căn, đáp ứng điều kiện Thiên linh căn, Biến dị và Ngũ hành; không bị tính là linh căn thấp. Đủ chín hệ, giữ ID, hệ chính và hệ số phát triển theo cảnh giới ×1,2–10; NPC sở hữu được phân loại Thiên kiêu. Sửa dữ liệu linh căn cũ khi nạp.
+- Hỗn Độn Đạo Thể: đáp ứng điều kiện thể chất có lợi tương thích, không giả mạo huyết mạch, bệnh thể hoặc thể chất thử thách. Giữ khuôn kinh mạch và tiến trình mở huyệt. Không bỏ qua điều kiện tu vi, cảnh giới hoặc các điều kiện sự kiện khác.
+- Kiểm thử mô phỏng các điều kiện ghép, kế thừa, dữ liệu lưu và hồi quy chức năng cũ; chưa xác nhận trực tiếp sự kiện cụ thể trên web game.
+
+## Thay đổi 4.7.7
+- Linh thú hóa hình học theo tối đa 3 chiêu tấn công của chủ từ cùng danh sách ứng viên cấp đồ Viên Mãn, lọc điều kiện đạo/cảnh giới và isStudySource của game. Ưu tiên chính xác đạo (vũ khí, tag hoặc món riêng của đạo), sau đó phù hợp hệ; lấy uy lực cao nhất, hòa thì xét hệ và hiệu quả.
+- Khi nâng lại sau đổi đạo, thay chiêu học theo cũ bằng chiêu hợp đạo mới. Giữ ấn ký/trận văn không thể tán, giới hạn studyCap và tổng 4 ô chiêu; không thêm vật phẩm vào túi. Chiêu học theo giữ cơ chế uy lực và không có cấp chiêu theo API gốc. Ngự linh loại khác vẫn dùng kỹ năng thông thường như 4.7.6.
+- Kiểm thử mô phỏng top 3, đổi đạo, giới hạn cảnh giới, API từ chối học, bảo toàn ấn ký, học đúng trần, dữ liệu gốc và 33 hồ sơ đạo có đủ 3 ứng viên. Chưa chạy trực tiếp trên game live.
 
 ## Thay đổi 4.7.6
 - Nâng tối đa ngự linh: chọn chiêu chủ công cùng hệ tu của chủ (ý cảnh hệ, đạo đã chọn, kinh mạch đang dùng, hoặc linh căn), xếp theo uy lực, phạm vi, xuyên hộ thể và hồi chiêu. Đọc các ứng viên từ danh sách lĩnh ngộ/thôn phệ hợp lệ của game; không thực sự nuốt/mất con nào. Dùng chiêu phù hợp khác khi không đủ lựa chọn.
