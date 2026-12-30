@@ -1,7 +1,7 @@
 {
   "id": "kiep455_chi_so",
-  "version": "4.5.0",
-  "main_sha256": "5df341b9989d91af8f1bf5b3e7db901cd2572f3d47a2c454c65043b12322f11e",
-  "yaml_sha256": "a27b5be976c01254f37a3fb148e222a48bc900d16f0e21a4a63b84bed138a23c",
-  "signature": "CgWrm743So4wimv5Va5pFIAD5ufuChaLxpfx5CQy7bBoaIu7P8XZ2UlbIzbq9Ie/4VQP5+zX5J9gVzsINBQvCA=="
+  "version": "4.5.1",
+  "main_sha256": "83cd2dce49ff29c7b24aab6a982d987dc54a6ef019203dbaebd60e54dc4bcade",
+  "yaml_sha256": "f71cda1922ba019451a20b92afe6afde56ac8c5f73ac907edae1532d29016bd5",
+  "signature": "KbA6JVxTe8c12uvRHfQbLJzO4Fot4loT9iVPaj5164ahTL0znS875RAuBQzEC7ebaPH5U+/Q3sQezQfEKn9Zog=="
 }
