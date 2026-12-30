@@ -1,12 +1,20 @@
-# Nghịch Thiên Cải Mệnh v4.6.1
+# Nghịch Thiên Cải Mệnh v4.7.0
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.6.1 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.7.0 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.7.0
+- Đăng ký nội dung mod sớm qua API và các hook khả dụng trước khi game kiểm tra ID save. Giữ nguyên ID cũ, bổ sung kiểm tra save/khôi phục dự phòng. Nếu game không cung cấp hook cần thiết sẽ báo lỗi; không bảo đảm cứu được save đã mất dữ liệu.
+- Thêm 600 chí bảo Bất Diệt · Nghịch Thiên thuộc 30 đạo/build (10 món một ô và 10 món hai ô mỗi đạo), dùng từ Phàm Nhân. Giữ 200 món trước đó và các món cũ.
+- Chọn bản mệnh phù hợp đạo thống, thần binh đúng loại vũ khí; bảo toàn bản mệnh đã tế luyện, có nút đổi riêng kèm xác nhận. Dùng giới hạn bản mệnh gốc của game.
+- Ba kiểu build xét khí mạch, huyệt, tương sinh/khắc, nội tại, chiêu hỗ trợ, trạng thái và combo; ưu tiên đồ Nghịch Thiên hợp đạo. Ma đạo giữ cặp nghịch có ích cho tà công, không ưu tiên nghịch vô ích. Tìm kiếm heuristic, không bảo đảm tối ưu toàn cục.
+- Kiểm thử mô phỏng với danh mục 0.3.6d và tài liệu API 0.3.6e: sáu cảnh giới, ba mục tiêu, bản mệnh kiếm, tương tác bị động, 600 vật phẩm và ba lần nạp save. Chưa kiểm thử trực tiếp trên trình duyệt game mới nhất.
+- Khuyến nghị sao lưu save và bản mod cũ trước khi cài. Nếu lỗi khi nạp kiếp, thử chức năng dự phòng của game; không vội tạo kiếp mới.
 
 ## Thay đổi 4.6.1
 - Viên Mãn > Cấp trang bị theo cảnh giới: chọn Chính/Ma, đạo thống và mục tiêu Tu Luyện, Phá Cảnh hoặc Chiến Đấu.
