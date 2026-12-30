@@ -1,12 +1,23 @@
-# Nghịch Thiên Cải Mệnh v4.7.3
+# Nghịch Thiên Cải Mệnh v4.7.5
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.7.3 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.7.5 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.7.5
+- Sửa Nâng tối đa ngự linh: lấy APTITUDE_MAX thực từ API game (6 = Thánh huyết), thay vì REFINE_APTITUDE_MAX (4) và trần rút thường theo khuôn. Áp dụng linh thú, ngự thú, cổ trùng, khôi lỗi, thi khôi, quỷ hồn. Không thay tên, khuôn, hệ hoặc tạo thêm con khi chỉ chọn nâng cấp.
+- Giữ cảnh giới, tu vi, ô chiêu, bậc chiêu, đặc tính và các nâng cấp riêng như phiên bản trước; không sửa giới hạn chung của game. Thông báo bậc tư chất sau nâng.
+- Kiểm thử mô phỏng sáu loại, chọn riêng, nhận tất cả, JSON roundtrip, lặp lại không tạo trùng, kiểm thử hồi quy cấp đồ và nạp save. Chưa thử trực tiếp trong game live.
+
+## Thay đổi 4.7.4
+- Tối ưu bộ cấp trang bị: lưu hình học, giới hạn tìm kiếm, giữ kiểm tra hợp lệ và thông khí của game. Ba mục tiêu giữ nguyên. Bộ chọn là heuristic nên bố cục có thể khác bản cũ.
+- Chia tính toán cấp trang bị thủ công/tự động theo đại cảnh giới thành lát ngắn, khóa bấm trùng và hủy nếu nhân vật đổi trước khi áp dụng. Một lần commit, không ghi save mỗi phương án.
+- Không mở cả nghìn ô túi theo danh mục mỗi khi cấp đồ, không tự thu nhỏ túi hiện tại. Tài Nguyên > Thu gọn ô túi dư là tùy chọn riêng, kiểm tra giữ mọi món.
+- Mô phỏng 48 ô mở: 2,375/7,989/6,542 giây xuống 0,453/0,642/0,728 giây (Tu Luyện/Phá Cảnh/Chiến Đấu); cả ba lấp đủ 48 ô, điểm nghịch 0. Mô phỏng 80 ô: lấp đủ 80. Kiểm tra chặn bấm trùng, trạng thái cũ, thu gọn túi, các test hồi quy 600 vật phẩm và 90 tổ hợp. Không đo trên Android hoặc game live; thao tác áp dụng cuối vẫn phụ thuộc engine game.
 
 ## Thay đổi 4.7.3
 - Gộp chức năng Bách Nghệ Viên Mãn: nghề, bí phương, tâm đắc được phép, 7 nhóm mini-game, ý cảnh và công pháp. Dùng giới hạn gốc.
