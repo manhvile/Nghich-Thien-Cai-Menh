@@ -1,12 +1,18 @@
-# Nghịch Thiên Cải Mệnh v4.7.1
+# Nghịch Thiên Cải Mệnh v4.7.2
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.7.1 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.7.2 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.7.2
+- Hotfix lỗi nạp save 0.3.6e: hook syncGridShape trước pha ready dùng Content do game truyền vào. Không đọc tuTien.content trước ready; giữ nguyên khuôn gốc và dữ liệu cũ.
+- Sửa giá grade 8 vượt 30000 và linh lực vượt 1.25 của chiêu. Giữ cả 600 ID và hình dạng.
+- Khôi phục chỉ khi có bản lưu dự phòng của game; không tự ghi đè. Không bảo đảm khôi phục save đã bị game cách ly hoặc hỏng.
+- Kiểm thử mô phỏng ba lần nạp lại, đồng bộ kinh mạch trước ready và 90 tổ hợp build. Chưa thử trên thiết bị Android thực tế.
 
 ## Thay đổi 4.7.1
 - Sửa lỗi nội dung ghi nhận trên game 0.3.6e: Phá giáp/Hàn 5–15%, Suy yếu mục rữa 20–30%, Bất khuất hồi chiêu từ 3 hiệp, xác suất gốc hiệu ứng hại tối đa 85%. Giữ 600 ID, hình dạng và phẩm.
