@@ -1,0 +1,26 @@
+id: kiep455_chi_so
+name: Nghịch Thiên Cải Mệnh
+version: 4.8.0
+api_version: 1
+description: |
+  Viên Mãn gọn: chỉ cấp trang bị thực sự lắp, đan từ Thần phẩm đến 99 mỗi loại, ngự linh ra trận; lập kế hoạch chia lát.
+  Sửa nhận diện Hồng Mông Đạo Căn và Hỗn Độn Đạo Thể trong điều kiện, thẩm định NPC và truyền thừa; giữ nguyên ID, khuôn, chỉ số tăng trưởng.
+  Linh thú hóa hình học tối đa 3 chiêu chủ công uy lực cao nhất hợp đạo Viên Mãn theo API học theo; giữ trần ô và ấn ký.
+  Ngự linh tối ưu chiêu theo hệ của chủ, lấp ô đặc tính bằng lựa chọn hợp lệ; bậc chiêu và phẩm dòng tối đa, bỏ dòng hết tác dụng, giữ ấn ký/trận văn.
+  Nâng tối đa ngự linh dùng trần tư chất thực (bậc 6 Thánh huyết), không dùng trần luyện bằng liệu. Áp dụng sáu loại.
+  Hotfix giảm lag cấp đồ: tìm kiếm có giới hạn, chia lát tính toán, kiểm tra trạng thái trước khi lắp; cấp ô túi vừa đủ và thu gọn ô dư tùy chọn.
+  Gộp Bách Nghệ; cấp đồ theo ba build, bỏ đồ bị thay trừ đồ khóa/kế thừa; bản mệnh/dị hỏa theo đại cảnh giới, nâng riêng.
+  Nhận/sàng lọc mọi ngự linh, linh thạch; nâng tối đa từng nhóm; duy trì lựa chọn Bất Diệt ở Vong Xuyên.
+  Hotfix nạp save: syncGridShape dùng Content tham số, không chạm tuTien.content trước ready; sửa giá và linh lực 600 chí bảo.
+  Sửa tỷ lệ hiệu ứng và hồi chiêu theo log 0.3.6e; xét 30 đạo và nhánh ý cảnh đang hoạt động, không mở khóa tỉ thí.
+  Đăng ký sớm ID cũ, kiểm tra save, 600 chí bảo theo 30 đạo, bản mệnh đúng đường tu, combo và huyệt theo đầu ra gốc.
+  Ba build Tu Luyện, Phá Cảnh, Chiến Đấu; cấp Nghịch Thiên phù hợp dù chưa có.
+  Bách Nghệ, build theo cảnh giới, tự nâng cấp sau đột phá, tái thiết kế pháp bảo và cầu tự ×3, hồi 1 năm.
+  Nhận theo từng phẩm, tìm vật phẩm theo tên và nhận từng món; giữ số lượng tiêu hao tùy chọn.
+  Hồng Mông Đạo Căn, Hỗn Độn Đạo Thể tăng trưởng theo cảnh giới ×1,2 đến ×10. Viên Mãn giữ chỉ số gốc hợp lệ.
+  Cập nhật qua GitHub có chữ ký, sao lưu và khôi phục. Đối chiếu API 0.3.6e.
+  Bấm mảnh ghép để mở hoặc thu gọn Tư Chất, Tài Nguyên, Viên Mãn và Ban Thưởng.
+  NPC dùng ngay hai đan Bất Diệt được tặng. Bỏ Bất khuất của địch.
+  Thắng trận báo thù sẽ kết liễu mục tiêu. Sao lưu trước khi dùng. Thao tác ghi dấu Dev.
+homepage: https://github.com/manhvile/Nghich-Thien-Cai-Menh
+script: main.js
