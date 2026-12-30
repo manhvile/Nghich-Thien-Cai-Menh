@@ -1,12 +1,25 @@
-# Nghịch Thiên Cải Mệnh v4.7.9
+# Nghịch Thiên Cải Mệnh v4.8.1
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.7.9 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.8.1 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.8.1
+- Dọn trang bị dư ngay trong Tài Nguyên/Viên Mãn; có xem số loại/số bản và xác nhận xóa. Không cần cấp bộ lại. Tùy chọn dọn sau cấp trang bị thủ công/Viên Mãn được bật sẵn, vẫn hỏi xác nhận; Hủy giữ đồ dư và cấp bộ như cũ. Không tự xóa toàn bộ đồ dư khi tự nâng sau đột phá.
+- Xóa công pháp, pháp khí, dụng cụ, trữ vật, phương tiện, dị hỏa không sử dụng, kể cả đồ cũ tự kiếm chưa khóa. Không xóa đồ đang lắp, bản mệnh/dị hỏa hiện tại, đồ khóa, đồ chọn kế thừa, bộ kinh mạch khác, chiêu học theo ngự linh, đồ chờ cất, đan, vật liệu, ID không xác định. Đăng ký Bảo lục đủ điều kiện trước khi xóa; giữ dữ liệu lĩnh ngộ. Sao lưu và khóa món muốn giữ trước khi dọn; không hoàn tác.
+- Dồn lại thứ tự túi, thu gọn ô dư qua API nếu xác minh được; tránh duyệt tên toàn bộ danh mục khi không tìm kiếm và giảm số lần đọc state khi hiển thị danh mục. Không thay đổi công thức build hay giới hạn vật phẩm.
+- Kiểm thử mô phỏng túi cũ 2056 loại xuống 90 loại, giảm 7918 ô trống; giữ nguyên đồ khóa/kế thừa/bộ khác/vật liệu/đan. Kiểm thử xác nhận/hủy dọn và cấp thủ công. Chưa đo hiệu năng thực tế trên thiết bị người dùng.
+
+## Thay đổi 4.8.0
+- Viên Mãn Chính/Ma: tối đa cảnh giới, nghề, ý cảnh và trang bị theo đạo; chỉ cấp món thực sự lắp ở kinh mạch/hàng trang bị, bản mệnh và dị hỏa. Thông thạo tối đa món được lắp; danh mục ứng viên đầy đủ chỉ tồn tại trong bản mô phỏng, không cấp cả kho. Nút Bách Nghệ riêng vẫn giữ chức năng cũ.
+- Thêm đan dược từ Thần phẩm trở lên, bổ sung tới 99 mỗi loại (giữ nếu đã có nhiều hơn). Không cấp linh dược/vật liệu, đan thấp phẩm hoặc đồ dư. Cấp trang bị theo cảnh giới cũng không giữ món cấp thử không được đeo.
+- Viên Mãn chỉ tạo và nâng đội ngự linh ra trận theo giới hạn game; giữ ngự linh đã sở hữu; nhận/nâng toàn bộ riêng ở Tài Nguyên. API ngự linh lỗi thì giữ đội cũ và báo, không chặn Viên Mãn.
+- Lập kế hoạch từng lát trên bản sao readCtx (khi có API); ghi một giao dịch sau khi kiểm tra trạng thái. Không tự xóa đồ đã có từ các bản cũ. Dùng Thu gọn ô túi dư để giảm ô trống.
+- Mô phỏng danh mục 3242 ứng viên/vật phẩm: 82 loại trong túi nhánh Chính, 70 nhánh Ma, gồm 13 loại đan và vật phẩm cũ; kiểm thử lặp, bảo toàn số lượng cũ, từ chối snapshot lỗi thời; 9 bộ hồi quy cũ đều qua. Chưa đo lag trực tiếp trên thiết bị/game live.
 
 ## Thay đổi 4.7.9
 - Cấp đồ có thể chạy lặp lại ở cùng cảnh giới hoặc sau đột phá, tính lại từ cảnh giới và kinh mạch hiện tại. Nếu dữ liệu vừa đồng bộ, thử lại một lần với snapshot mới; không ghi trên snapshot đã lỗi thời. Khi đang tự nâng, nút cấp thủ công đợi lượt tự nâng xong.
