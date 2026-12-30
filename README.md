@@ -1,12 +1,21 @@
-# Nghịch Thiên Cải Mệnh v4.7.0
+# Nghịch Thiên Cải Mệnh v4.7.1
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.7.0 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.7.1 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.7.1
+- Sửa lỗi nội dung ghi nhận trên game 0.3.6e: Phá giáp/Hàn 5–15%, Suy yếu mục rữa 20–30%, Bất khuất hồi chiêu từ 3 hiệp, xác suất gốc hiệu ứng hại tối đa 85%. Giữ 600 ID, hình dạng và phẩm.
+- Kiểm tra 600 định nghĩa theo các quy tắc xuất hiện trong log. Dùng khai báo chính thức, không tự tạo lại món mới nếu game đã từ chối; hiển thị cảnh báo.
+- Hồ sơ chọn đồ riêng cho 30 đạo/build và ba mục tiêu. Xét nhánh ý cảnh đang thực sự hoạt động, vũ khí, hiệu ứng, nội tại, ngự linh, lượng phù/trận bàn đang có. Không tự đổi nhánh ý cảnh.
+- Tăng cộng hưởng đặc trưng, ví dụ tích/tiêu Hàn, tích/tiêu Phá giáp, Dẫn bạo và huyết nguyên. Bản mệnh đúng đạo trong danh mục hợp lệ của game; nếu không có thì giữ cũ hoặc để trống.
+- Chức năng Viên Mãn giữ đủ linh thú/cổ trùng cũ; ưu tiên ngự linh đúng loại của đạo đã chọn nếu danh mục và API cho phép.
+- Kiểm thử mô phỏng bằng danh mục và hợp đồng API đã có, chưa chạy trình kiểm tra thực tế của app Android. Không đảm bảo mọi quy tắc mới của game đã được tái hiện; sao lưu kiếp trước khi cài.
+- Chưa thay đổi khóa Tỉ thí.
 
 ## Thay đổi 4.7.0
 - Đăng ký nội dung mod sớm qua API và các hook khả dụng trước khi game kiểm tra ID save. Giữ nguyên ID cũ, bổ sung kiểm tra save/khôi phục dự phòng. Nếu game không cung cấp hook cần thiết sẽ báo lỗi; không bảo đảm cứu được save đã mất dữ liệu.
