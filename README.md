@@ -1,12 +1,21 @@
-# Nghịch Thiên Cải Mệnh v4.8.1
+# Nghịch Thiên Cải Mệnh v4.9.0
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.8.1 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.9.0 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.9.0
+- Bỏ hai nút Kiểm tra khả năng tiếp tục kiếp / Khôi phục kiếp dự phòng của game; không tự đổi save, nhận diện kiếp mới và hủy tác vụ cũ. Giữ nút khôi phục *phiên bản mod* của bộ cập nhật (không phải save).
+- Ngừng đăng ký 841 món thêm từ các bản cũ (40 bảo vật + 200 vật phẩm theo hệ + 600 theo đạo + Vạn Ma Giáp Y). Giữ 12 món: hai châu, hai đan, Bảo Mệnh Phù, bảy món trang bị hàng dưới. Món cũ đã ngừng phát hành bị loại khỏi túi, lưới, bản mệnh, NPC, bộ lưu và danh sách kế thừa khi hook load/prune tương thích. Món gốc và 12 món giữ lại không bị chủ động xóa. Không thể giữ một món đã bị xóa khỏi danh mục; hãy xuất save trước khi cập nhật. Đồ đang sử dụng thuộc nhóm bị bỏ cũng sẽ mất, cấp lại bộ sau cập nhật.
+- Bộ cấp trang bị ưu tiên phẩm, đạo và ba mục tiêu. Lần đầu một cấu hình chưa có preset vẫn tính một lượt giới hạn, các lần sau đọc bản nhớ (tối đa 40 bộ lưu trình duyệt), chỉ lắp nếu kiểm tra API thông mạch/điều kiện đạt. Không phải thư viện tính sẵn mọi tổ hợp: API kernel chạy trong game mới có thể kiểm chứng. Không khẳng định tối ưu toàn cục.
+- Hai châu: mỗi điểm ma niệm/đạo tâm gốc = +1% tổng chỉ số có lợi; nhiều bản cộng tuyến tính, không tự tăng nguồn. Hệ số châu giới hạn 10^9 và kết quả giới hạn số nguyên an toàn; hộ thể giữ trần gốc. Tư chất tăng theo đại cảnh giới 2/3/5/8/12/20, nhân hiệu dụng, không ghi số giả vào chỉ số gốc. Huyệt theo bậc, không đổi kích thước khuôn.
+- Bảo cụ hàng dưới dùng trường gốc và hook có công bố: thêm 150 ô so với mẫu, giá mua/bán, dụng cụ giảm liệu và xác suất thất bại, đan thêm 3, phù thêm 2 khi xác định được kết quả, phương tiện tăng tốc/tầm, dị hỏa tăng điểm và giảm phần hỏa độc phát sinh khi thôn phệ. Các hook tùy phiên bản; không giả định mọi mini-game đều được bảo đảm thắng.
+- Thăng phẩm bản mệnh trong Nâng tối đa: chọn Tiên/Thần hoặc cường hóa Nghịch Thiên/Bất Diệt ×1,5; cấp cuối là cờ riêng của mod, vẫn lưu phẩm gốc Thần để không phá trần game. Không phải phẩm native 8 hoặc bảo đảm mang bản mệnh qua kiếp. Giữ văn và kinh nghiệm tế luyện.
+- Kiểm thử mô phỏng: 9 bộ hồi quy; danh mục 3242 → 2401 (cùng bộ dữ liệu); Viên Mãn 45/40 loại trong túi Chính/Ma. Preset lặp giảm số phép tính kinh mạch 67 → 2. Chưa đo trên game live; có thể cần chỉnh hook sau bản cập nhật của game.
 
 ## Thay đổi 4.8.1
 - Dọn trang bị dư ngay trong Tài Nguyên/Viên Mãn; có xem số loại/số bản và xác nhận xóa. Không cần cấp bộ lại. Tùy chọn dọn sau cấp trang bị thủ công/Viên Mãn được bật sẵn, vẫn hỏi xác nhận; Hủy giữ đồ dư và cấp bộ như cũ. Không tự xóa toàn bộ đồ dư khi tự nâng sau đột phá.

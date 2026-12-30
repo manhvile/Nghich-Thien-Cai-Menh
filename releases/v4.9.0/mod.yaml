@@ -1,0 +1,14 @@
+id: kiep455_chi_so
+name: Nghịch Thiên Cải Mệnh
+version: 4.9.0
+api_version: 1
+description: |
+  4.9.0: dừng 841 vật phẩm custom cũ; giữ đúng 12 món: hai châu, hai đan, Bảo Mệnh Phù và bảy trang bị hàng dưới. Bỏ nút kiểm tra/khôi phục kiếp dự phòng, không tự đổi save.
+  Cấp đồ theo ba mục tiêu, ưu tiên phẩm và hợp đạo; nhớ bố cục theo khuôn/ô/cảnh giới/hệ, kiểm tra lại theo API gốc. Không cấp toàn bộ ứng viên vào túi.
+  Hồng Mông Đạo Căn và Hỗn Độn Đạo Thể ×2,3,5,8,12,20 theo cảnh giới trên chỉ số hiệu dụng. Hai châu cộng phần trăm theo ma niệm/đạo tâm gốc; không tự nhân nguồn.
+  Bách Nghệ giảm hỏng và tăng hạng mẻ; dụng cụ custom có hiệu ứng qua trường và hook gốc nếu game hỗ trợ. Bản mệnh thêm thăng phẩm Tiên/Thần/cường hóa Nghịch Thiên bằng mod, giữ phẩm gốc hợp lệ của save.
+  Tương thích save cũ: loại ID custom ngừng phát hành, giữ ID còn hợp lệ và lựa chọn kế thừa; không nạp kiếp cũ. Tự làm mới khi sang kiếp.
+  Dọn đồ dư có xác nhận, giữ đồ đang lắp/khóa/kế thừa/bộ lưu. Nhận đồ theo phẩm/tìm tên, linh thạch, ngự linh, Viên Mãn, Ban Thưởng, dịch chuyển, thù hận, bảo mệnh, hai đan và cập nhật có chữ ký tiếp tục hoạt động theo API hiện có.
+  Không thay đổi khóa tỉ thí. Đã kiểm thử mô phỏng theo API tham chiếu 0.3.6e; chưa kiểm thử live.
+homepage: https://github.com/manhvile/Nghich-Thien-Cai-Menh
+script: main.js
