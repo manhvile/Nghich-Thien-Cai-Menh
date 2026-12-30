@@ -1,12 +1,17 @@
-# Nghịch Thiên Cải Mệnh v4.7.5
+# Nghịch Thiên Cải Mệnh v4.7.6
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.7.5 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.7.6 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.7.6
+- Nâng tối đa ngự linh: chọn chiêu chủ công cùng hệ tu của chủ (ý cảnh hệ, đạo đã chọn, kinh mạch đang dùng, hoặc linh căn), xếp theo uy lực, phạm vi, xuyên hộ thể và hồi chiêu. Đọc các ứng viên từ danh sách lĩnh ngộ/thôn phệ hợp lệ của game; không thực sự nuốt/mất con nào. Dùng chiêu phù hợp khác khi không đủ lựa chọn.
+- Lấp ô chiêu/đặc tính, nâng bậc chiêu tối đa và dòng tốt tới phẩm Tiên hoặc phẩm cố định; giữ chiêu ấn ký, học theo chủ và trận văn đã lắp; bỏ dòng xấu/hết tác dụng. Giữ huyết mạch bậc 6, các chỉ số tối đa cũ. Dùng giới hạn gốc, báo nếu game không cung cấp đủ lựa chọn hợp lệ thay vì bịa ID.
+- Đối chiếu API và mô phỏng 10 hệ × 6 loại, đủ 4 chiêu, 3 đặc tính và 4 dòng với danh sách hợp lệ mô phỏng; kiểm thử hồi quy nạp save, build và ngự linh. Chưa kiểm thử game trực tiếp, số lựa chọn có thể khác theo loài hoặc phiên bản.
 
 ## Thay đổi 4.7.5
 - Sửa Nâng tối đa ngự linh: lấy APTITUDE_MAX thực từ API game (6 = Thánh huyết), thay vì REFINE_APTITUDE_MAX (4) và trần rút thường theo khuôn. Áp dụng linh thú, ngự thú, cổ trùng, khôi lỗi, thi khôi, quỷ hồn. Không thay tên, khuôn, hệ hoặc tạo thêm con khi chỉ chọn nâng cấp.
