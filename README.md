@@ -1,12 +1,21 @@
-# Nghịch Thiên Cải Mệnh v4.7.2
+# Nghịch Thiên Cải Mệnh v4.7.3
 
 Mod cho Vạn Kiếp Tu Tiên. Đối chiếu API bản 0.3.6e. Không phải bản game độc lập.
 
 ## Cài đặt
-Tải ZIP trong releases/v4.7.2 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
+Tải ZIP trong releases/v4.7.3 và dùng trình quản lý mod của game để cài. Sao lưu save và ZIP bản cũ trước khi cập nhật. Giữ nguyên ID mod để tương thích save.
 
 ## Cập nhật
 Mở mod > Tài Nguyên > Kiểm tra cập nhật. Có thể bật kiểm tra và cài tự động khi khởi động. Chỉ bản có chữ ký hợp lệ mới cài; bản cũ được sao lưu. Lưu game và tải lại trang để dùng bản mới. Nếu lỗi, dùng Khôi phục bản trước hoặc cài lại ZIP đã lưu. Nếu game đổi API hoặc kho mod, có thể phải cập nhật thủ công. Không đảm bảo hoạt động với mọi bản game tương lai.
+
+## Thay đổi 4.7.3
+- Gộp chức năng Bách Nghệ Viên Mãn: nghề, bí phương, tâm đắc được phép, 7 nhóm mini-game, ý cảnh và công pháp. Dùng giới hạn gốc.
+- Xóa nút tự xếp kinh mạch riêng; dùng Cấp trang bị theo cảnh giới và ba mục tiêu. Giữ danh mục 600 chí bảo cũ, ưu tiên hiệu quả và phẩm phù hợp. Không ép nghịch hệ; tìm kiếm heuristic, không bảo đảm tối ưu tuyệt đối.
+- Bỏ các bản trang bị cũ thực sự bị thay sau khi lắp thành công, không xóa số dư riêng, đồ khóa, đồ đã chọn kế thừa hoặc đồ còn dùng trong bộ kinh mạch khác. Hàng dưới cũng áp dụng.
+- Đánh giá bản mệnh/dị hỏa khi đột phá đại cảnh giới, không tự max tế luyện. Có mục Nâng tối đa riêng gồm bản mệnh, dị hỏa, linh thú, ngự thú, cổ trùng, khôi lỗi, thi khôi, quỷ hồn. Chỉ nâng nhóm đang sở hữu và được chọn.
+- Tài nguyên có nhập linh thạch và nhận ngự linh theo tên, loại, cảnh giới khuôn hoặc tất cả. Ngự Linh Viên Mãn nhận và nâng toàn bộ sáu loại, không tạo trùng khuôn/loại.
+- Vong Xuyên: ghi Bảo lục theo API gốc, đăng ký danh mục sớm, giữ lựa chọn Bất Diệt hợp lệ qua migration và kiểm tra danh sách ở lúc tạo kiếp. Không mở thêm ô kế thừa hoặc áp dụng bù đồ trong kiếp Tuyệt Mệnh. Phụ thuộc hook của phiên bản game; không bảo đảm cứu đồ đã mất ở kiếp cũ, không phục nguyên dữ liệu biến thể mà game đã loại bỏ.
+- Kiểm thử mô phỏng 5 lần chuyển kiếp, 3 lần nạp lại, 600 định nghĩa và 90 tổ hợp đạo/mục tiêu, dọn đồ có hoàn tác, nhận và nâng riêng 6 loại, tâm đắc, đổi dị hỏa. Chưa chạy trên thiết bị Android/game live. Sao lưu trước khi dùng.
 
 ## Thay đổi 4.7.2
 - Hotfix lỗi nạp save 0.3.6e: hook syncGridShape trước pha ready dùng Content do game truyền vào. Không đọc tuTien.content trước ready; giữ nguyên khuôn gốc và dữ liệu cũ.
